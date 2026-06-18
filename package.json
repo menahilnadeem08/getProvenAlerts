@@ -1,0 +1,13 @@
+{
+  "name": "get-proven-alerts",
+  "version": "1.0.0",
+  "description": "GitHub Branch Monitor to Google Chat Notification Script",
+  "main": "monitor.js",
+  "scripts": {
+    "start": "node monitor.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
